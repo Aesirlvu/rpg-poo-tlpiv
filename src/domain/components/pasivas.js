@@ -44,7 +44,6 @@ export const Adaptable = {
     const stats = ["ataque", "defensa", "agilidad"];
     const statRobada = stats[Math.floor(Math.random() * stats.length)];
 
-    // El bono se guarda en una propiedad temporal del personaje para que los getters lo usen
     portador.bonosTemporales = portador.bonosTemporales || {};
     portador.bonosTemporales[statRobada] = Math.floor(
       oponente.statsBase[statRobada] * 0.2
@@ -69,8 +68,7 @@ export const Resolucion = {
           `🐢 [Pasiva] ¡Resolución de ${portador.nombre} activada!`
         )
       );
-      // Esto es un ejemplo de un efecto condicional. Se gestiona en el getter de defensa.
     }
-    return daño; // No modifica el daño directamente, la defensa aumentada lo hará.
+    return daño;
   },
 };

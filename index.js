@@ -19,7 +19,6 @@ const personajesDisponibles = {
   5: { nombre: "Camaleon", clase: Camaleon },
 };
 
-// --- Base de Datos de Items ---
 const itemsDisponibles = [
   new Item("Espada Corta", "+5 de Ataque.", { ataque: 5 }),
   new Item("Escudo de Roble", "+8 de Defensa.", { defensa: 8 }),
@@ -62,7 +61,6 @@ async function seleccionarPersonaje(interfaz, jugadorNumero) {
 
 async function faseDeEquipamiento(personaje, interfaz) {
   itemsDisponibles.forEach((item) => {
-    // Evitar duplicados si se reinicia el juego
     if (
       !personaje.inventario.items.includes(item) &&
       !personaje.inventario.itemsEquipados.includes(item)
@@ -93,7 +91,6 @@ async function faseDeEquipamiento(personaje, interfaz) {
       if (eleccion === "continuar") {
         continuar = true;
       } else if (eleccion === "desequipar") {
-        // Sub-menú para desequipar
         const itemsAdesequipar = personaje.inventario.itemsEquipados.map(
           (item, index) => ({
             name: index,

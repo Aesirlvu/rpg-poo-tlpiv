@@ -30,13 +30,12 @@ export class Aguila extends Personaje {
     switch (habilidad.nombre) {
       case "Picado Rápido":
         const daño = this.ataque * 1.5;
-        informe = objetivo.recibirDaño(daño, this); // CORREGIDO: Se añade 'this'
+        informe = objetivo.recibirDaño(daño, this);
         informe = `${this.nombre} usa ${habilidad.nombre} causando ${Math.floor(
           daño
         )} de daño. ${informe}`;
         break;
       case "Vuelo Rápido":
-        // CORREGIDO: Se modifica bonosTemporales, no la stat directamente.
         this.bonosTemporales.agilidad =
           (this.bonosTemporales.agilidad || 0) + habilidad.poder;
         informe = `${this.nombre} usa ${habilidad.nombre} y su agilidad aumenta temporalmente.`;

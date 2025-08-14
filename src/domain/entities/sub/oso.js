@@ -20,7 +20,6 @@ export class Oso extends Personaje {
     );
   }
 
-  // La lógica de la habilidad activa sigue aquí
   usarHabilidad(objetivo, habilidadIndex) {
     const habilidad = this.habilidades[habilidadIndex];
     if (!habilidad) return "Habilidad inválida seleccionada.";

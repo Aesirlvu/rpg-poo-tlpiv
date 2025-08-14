@@ -20,7 +20,7 @@ export class Personaje {
     this.habilidades = habilidadesActivas;
     this.pasivasInnatas = pasivasInnatas;
     this.inventario = new Inventario();
-    this.bonosTemporales = {}; // Para buffs/debuffs o pasivas como la del Camaleón
+    this.bonosTemporales = {};
 
     this.#vida = this.vidaMaxima;
     this.#estaMuerto = false;
@@ -71,7 +71,6 @@ export class Personaje {
     return !this.#estaMuerto;
   }
 
-  // LÓGICA DE COMBATE CON COMPONENTES
   equiparItem(itemIndex) {
     const itemEquipado = this.inventario.equipar(itemIndex);
 
@@ -168,10 +167,8 @@ export class Personaje {
     this.#turnosDeVeneno = duracion;
   }
 
-  // MÉTODOS EXISTENTES
-  usarHabilidad(objetivo, habilidadIndex) {
-    throw new Error("Cada personaje debe implementar su propia habilidad.");
-  }
+  usarHabilidad(objetivo, habilidadIndex) {}
+
   reducirCooldown() {
     this.habilidades.forEach((h) => {
       if (h.cooldownActual > 0) h.cooldownActual--;

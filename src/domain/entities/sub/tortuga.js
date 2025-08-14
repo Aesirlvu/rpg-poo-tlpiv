@@ -29,12 +29,10 @@ export class Tortuga extends Personaje {
     let informe = "";
     switch (habilidad.nombre) {
       case "Escudo Caparazón":
-        // CORREGIDO: Se modifica bonosTemporales.
         this.bonosTemporales.defensa = (this.bonosTemporales.defensa || 0) + 15;
         informe = `${this.nombre} usa ${habilidad.nombre} y aumenta masivamente su defensa.`;
         break;
       case "Refugio":
-        // CORREGIDO: Se modifica bonosTemporales.
         this.bonosTemporales.defensa =
           (this.bonosTemporales.defensa || 0) + habilidad.poder;
         informe = `${this.nombre} usa ${habilidad.nombre} y aumenta su defensa.`;

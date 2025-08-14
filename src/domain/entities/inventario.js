@@ -29,7 +29,6 @@ export class Inventario {
     return item;
   }
 
-  // --- NUEVO MÉTODO ---
   desequipar(itemIndex) {
     if (itemIndex < 0 || itemIndex >= this.itemsEquipados.length) {
       console.log("Índice de item inválido para desequipar.");
