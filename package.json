@@ -1,0 +1,18 @@
+{
+  "name": "rpg-poo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "chalk": "^5.5.0",
+    "enquirer": "^2.4.1",
+    "prompt-sync": "^4.2.0"
+  }
+}
